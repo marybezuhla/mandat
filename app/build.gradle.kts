@@ -53,6 +53,16 @@ android {
         compose = true
     }
 
+    // The invented demo base: the screen tests and the debug build's store screenshots both load it
+    // (src/demo; the base itself is src/test/resources/demo.bin). Release builds never carry it.
+    sourceSets {
+        getByName("debug") {
+            java.srcDir("src/demo/java")
+            assets.srcDir("src/test/resources")
+        }
+        getByName("test") { java.srcDir("src/demo/java") }
+    }
+
     // Screen checks run on the computer (Robolectric) and need the app's resources
     testOptions {
         unitTests {
