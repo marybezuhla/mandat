@@ -7,4 +7,8 @@ import ua.mandat.data.MandatDb
 object DemoHook {
     @Suppress("UNUSED_PARAMETER")
     fun afterOpen(context: Context, db: MandatDb) = Unit
+
+    /** The «screenshots are allowed» banner always shows in release builds. */
+    @Suppress("UNUSED_PARAMETER")
+    fun storeScreenshots(context: Context) = false
 }

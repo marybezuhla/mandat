@@ -29,6 +29,8 @@ tap() {
   echo "::error::'$1' not found on screen"; grep -o 'text="[^"]\{1,40\}\|content-desc="[^"]\{1,40\}' "$TMP/ui.xml" | head -40 || true
   adb exec-out screencap -p > "$OUT/missing.png" || true; return 1
 }
+# Taps the label only if it is on screen (an optional reminder), quietly
+tap_if() { dump; if XY=$(python3 "$HERE/find.py" "$TMP/ui.xml" "$1"); then adb shell input tap $XY; sleep 2; fi; return 0; }
 shot() { sleep 2; adb exec-out screencap -p > "$OUT/$1.png"; echo "shot $LANG_DIR/$1"; }
 up() { adb shell input swipe 540 1900 540 $((1900 - ${UP_DY:-1000})) 800; sleep 2; }
 to_top() {  # label [target y]
@@ -65,7 +67,7 @@ start_app() {
 unlock_app() {
   dump
   if python3 "$HERE/find.py" "$TMP/ui.xml" "$(s ${RES:-values} unlock)" >/dev/null || python3 "$HERE/find.py" "$TMP/ui.xml" "$(s ${RES:-values} first_run_start)" >/dev/null; then
-    tap "$(s ${RES:-values} unlock)" || tap "$(s ${RES:-values} first_run_start)"
+    tap_if "$(s ${RES:-values} unlock)"; tap_if "$(s ${RES:-values} first_run_start)"
   fi
   enter_pin
 }
@@ -89,17 +91,19 @@ run() {
   # Asks for the demo base; it is loaded as soon as Mandat is unlocked
   adb shell am start -W -n $PKG/.DemoActivity >/dev/null; sleep 5
   unlock_app
-  start_app
+  # Opened once more, so every screen reads the demo base; the backup reminder is put off
+  start_app; start_app; tap_if "$(s $RES backup_due_later)"
   shot 01_today
   tap "$(s $RES tab_matters)"; shot 02_matters
   tap "$(s $RES tab_review)"; sleep 3; shot 04_review
   tap "$(s $RES tab_time)"; sleep 3; shot 05_time
   tap "$(s $RES options)"; tap "$(s $RES opt_privacy)"; sleep 2; shot 03_privacy
   back
-  adb shell cmd uimode night yes >/dev/null; start_app; shot 06_today_night
+  adb shell cmd uimode night yes >/dev/null; start_app; tap_if "$(s $RES backup_due_later)"; shot 06_today_night
   adb shell cmd uimode night no >/dev/null; start_app
   tap "$(s $RES options)"; tap "$(s $RES opt_look)"; sleep 2; shot 07_look
-  to_top "$(s $RES about_title)" 300; tap "$(s $RES about_title)"; sleep 2; shot 08_about
+  # About is the last group: opened, then the page scrolled to its end
+  MAX_UP=4 to_top "$(s $RES about_title)" 300 || true; tap "$(s $RES about_title)"; sleep 2; up; up; shot 08_about
 }
 
 # For review: a narrow phone with a large font, and a tablet by day and at night.

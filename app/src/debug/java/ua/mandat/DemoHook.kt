@@ -13,6 +13,9 @@ import java.io.File
 object DemoHook {
     fun pending(context: Context) = File(context.filesDir, "demo-pending")
 
+    /** Set by [DemoActivity]: the store screenshots leave out the «screenshots are allowed» banner. */
+    fun storeScreenshots(context: Context) = File(context.filesDir, "store-screenshots").exists()
+
     fun afterOpen(context: Context, db: MandatDb) {
         val flag = pending(context)
         if (!flag.exists()) return

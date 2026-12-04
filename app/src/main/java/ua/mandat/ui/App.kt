@@ -96,10 +96,12 @@ fun App(session: Session, onUnlock: () -> Unit, onStartOver: () -> Unit) {
     Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
       Column(Modifier.fillMaxSize()) {
         // Over every screen, the lock screen included: screenshots are allowed right now
-        if (session.screenshotsAllowed) ScreenshotsBanner(session)
+        // (not in the debug build's store screenshots, see DemoHook)
+        val banner = session.screenshotsAllowed && !ua.mandat.DemoHook.storeScreenshots(androidx.compose.ui.platform.LocalContext.current)
+        if (banner) ScreenshotsBanner(session)
         Box(
             Modifier.weight(1f).let {
-                if (session.screenshotsAllowed) it.consumeWindowInsets(androidx.compose.foundation.layout.WindowInsets.statusBars) else it
+                if (banner) it.consumeWindowInsets(androidx.compose.foundation.layout.WindowInsets.statusBars) else it
             },
         ) {
         when (val state = session.state) {
