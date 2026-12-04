@@ -49,6 +49,11 @@ to_top() {  # label [target y]
   echo "::error::'$1' not found while scrolling"; return 1
 }
 back() { adb shell input keyevent KEYCODE_BACK; sleep 2; }
+# The phone's lock screen (after the restart that changes the language): wake, swipe away, PIN
+unlock_phone() {
+  adb shell input keyevent KEYCODE_WAKEUP; sleep 1; adb shell wm dismiss-keyguard; sleep 2
+  adb shell input text "$PIN"; adb shell input keyevent KEYCODE_ENTER; sleep 4
+}
 # The phone's own lock prompt: the PIN, as a person types it
 enter_pin() { sleep 3; adb shell input text "$PIN"; adb shell input keyevent KEYCODE_ENTER; sleep 6; }
 # Mandat opens locked after every start: «Start» the first time, «Unlock» after that
@@ -70,6 +75,7 @@ run() {
   sleep 10; adb wait-for-device
   for i in $(seq 1 60); do [ "$(adb shell getprop sys.boot_completed | tr -d '\r')" = 1 ] && break; sleep 3; done
   sleep 15
+  unlock_phone
   demo enter; demo clock -e hhmm 1405; demo notifications -e visible false
   adb shell cmd uimode night no >/dev/null
   # Asks for the demo base; it is loaded as soon as Mandat is unlocked
