@@ -56,10 +56,18 @@ unlock_phone() {
 }
 # The phone's own lock prompt: the PIN, as a person types it
 enter_pin() { sleep 3; adb shell input text "$PIN"; adb shell input keyevent KEYCODE_ENTER; sleep 6; }
-# Mandat opens locked after every start: «Start» the first time, «Unlock» after that
+# Mandat opens locked after every start and asks for the phone's PIN at once (the system prompt
+# «Open Mandat»); its own «Unlock» button is there only if that prompt was dismissed.
 start_app() {
   adb shell am force-stop $PKG; adb shell am start -W -n $PKG/.ui.MainActivity >/dev/null; sleep 5
-  tap "$(s ${RES:-values} unlock)" && enter_pin
+  unlock_app
+}
+unlock_app() {
+  dump
+  if python3 "$HERE/find.py" "$TMP/ui.xml" "$(s ${RES:-values} unlock)" >/dev/null || python3 "$HERE/find.py" "$TMP/ui.xml" "$(s ${RES:-values} first_run_start)" >/dev/null; then
+    tap "$(s ${RES:-values} unlock)" || tap "$(s ${RES:-values} first_run_start)"
+  fi
+  enter_pin
 }
 
 s() { grep -o "name=\"$2\">[^<]*" "$ROOT/app/src/main/res/$1/strings.xml" | cut -d'>' -f2 | sed "s/\\\\'/'/g"; }
@@ -80,7 +88,7 @@ run() {
   adb shell cmd uimode night no >/dev/null
   # Asks for the demo base; it is loaded as soon as Mandat is unlocked
   adb shell am start -W -n $PKG/.DemoActivity >/dev/null; sleep 5
-  if tap "$(s $RES first_run_start)"; then enter_pin; else tap "$(s $RES unlock)" && enter_pin; fi
+  unlock_app
   start_app
   shot 01_today
   tap "$(s $RES tab_matters)"; shot 02_matters
