@@ -917,7 +917,7 @@ class Session(app: Application) : AndroidViewModel(app) {
         state = LockState.Opening
         background.launch {
             val opened = try {
-                MandatDb.open(getApplication(), passphrase)
+                MandatDb.open(getApplication(), passphrase).also { ua.mandat.DemoHook.afterOpen(getApplication(), it) }
             } catch (e: Throwable) {
                 // Any failure (also of the native library) leaves Mandat locked, never crashed
                 null
