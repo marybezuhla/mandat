@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.BackupCryptoTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-05T19:03:52.721Z" hostname="runnervm5g69j" time="0.508">
+  <properties/>
+  <testcase name="tinyFilesAreRefused" classname="ua.mandat.BackupCryptoTest" time="0.002"/>
+  <testcase name="argon2idMatchesTheReferenceImplementation" classname="ua.mandat.BackupCryptoTest" time="0.29"/>
+  <testcase name="changedDataIsDetected" classname="ua.mandat.BackupCryptoTest" time="0.064"/>
+  <testcase name="fileHasNoReadableMarker" classname="ua.mandat.BackupCryptoTest" time="0.02"/>
+  <testcase name="suggestedPasswordHasSixWords" classname="ua.mandat.BackupCryptoTest" time="0.004"/>
+  <testcase name="roundTrip" classname="ua.mandat.BackupCryptoTest" time="0.036"/>
+  <testcase name="wrongPasswordIsRefused" classname="ua.mandat.BackupCryptoTest" time="0.035"/>
+  <testcase name="opensAFileMadeByTheRecoveryScriptFormat" classname="ua.mandat.BackupCryptoTest" time="0.018"/>
+  <testcase name="obviouslyWeakPasswordsAreRefused" classname="ua.mandat.BackupCryptoTest" time="0.001"/>
+  <testcase name="changedNonceIsDetected" classname="ua.mandat.BackupCryptoTest" time="0.034"/>
+  <testcase name="aRefusedPasswordSaysWhichRuleItBreaks" classname="ua.mandat.BackupCryptoTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

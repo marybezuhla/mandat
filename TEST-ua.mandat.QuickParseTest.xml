@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.QuickParseTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-05T19:04:06.718Z" hostname="runnervm5g69j" time="0.01">
+  <properties/>
+  <testcase name="peopleInAnyCase" classname="ua.mandat.QuickParseTest" time="0.003"/>
+  <testcase name="dates" classname="ua.mandat.QuickParseTest" time="0.0"/>
+  <testcase name="kinds" classname="ua.mandat.QuickParseTest" time="0.003"/>
+  <testcase name="whatWasPromisedOrHandedToTheOwnerIsToldApart" classname="ua.mandat.QuickParseTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

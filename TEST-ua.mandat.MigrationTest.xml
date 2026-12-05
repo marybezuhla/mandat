@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.MigrationTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-12-05T19:04:04.991Z" hostname="runnervm5g69j" time="1.713">
+  <properties/>
+  <testcase name="oddCopiesAreRefusedByThePhonesOwnParserToo" classname="ua.mandat.MigrationTest" time="0.04"/>
+  <testcase name="damagedValuesInABackupAreBroughtInRange" classname="ua.mandat.MigrationTest" time="0.408"/>
+  <testcase name="copyInPartsRoundTrip" classname="ua.mandat.MigrationTest" time="0.361"/>
+  <testcase name="oldBackupsRestore" classname="ua.mandat.MigrationTest" time="0.153"/>
+  <testcase name="fromVersion1" classname="ua.mandat.MigrationTest" time="0.088"/>
+  <testcase name="fromVersion2" classname="ua.mandat.MigrationTest" time="0.082"/>
+  <testcase name="fromVersion3" classname="ua.mandat.MigrationTest" time="0.087"/>
+  <testcase name="fromVersion5" classname="ua.mandat.MigrationTest" time="0.086"/>
+  <testcase name="fromVersion7" classname="ua.mandat.MigrationTest" time="0.079"/>
+  <testcase name="todaysBackupRoundTrip" classname="ua.mandat.MigrationTest" time="0.096"/>
+  <testcase name="newerBackupIsRefused" classname="ua.mandat.MigrationTest" time="0.044"/>
+  <testcase name="fromVersion16" classname="ua.mandat.MigrationTest" time="0.068"/>
+  <testcase name="migrationKeepsMeaning" classname="ua.mandat.MigrationTest" time="0.068"/>
+  <testcase name="copyInPartsIsCheckedAgainstTodaysTables" classname="ua.mandat.MigrationTest" time="0.05"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

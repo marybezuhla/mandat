@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.screens.ScreensTest" tests="43" skipped="0" failures="0" errors="0" timestamp="2026-12-05T19:04:26.249Z" hostname="runnervm5g69j" time="11.323">
+  <properties/>
+  <testcase name="timeDark" classname="ua.mandat.screens.ScreensTest" time="0.514"/>
+  <testcase name="rolesAssistant" classname="ua.mandat.screens.ScreensTest" time="0.33"/>
+  <testcase name="rolesFirst" classname="ua.mandat.screens.ScreensTest" time="0.272"/>
+  <testcase name="todayDark" classname="ua.mandat.screens.ScreensTest" time="0.348"/>
+  <testcase name="community" classname="ua.mandat.screens.ScreensTest" time="0.318"/>
+  <testcase name="budget" classname="ua.mandat.screens.ScreensTest" time="0.386"/>
+  <testcase name="dashboardOfficial" classname="ua.mandat.screens.ScreensTest" time="0.279"/>
+  <testcase name="dashboard" classname="ua.mandat.screens.ScreensTest" time="0.294"/>
+  <testcase name="promises" classname="ua.mandat.screens.ScreensTest" time="0.279"/>
+  <testcase name="people" classname="ua.mandat.screens.ScreensTest" time="0.268"/>
+  <testcase name="periodMoved" classname="ua.mandat.screens.ScreensTest" time="0.258"/>
+  <testcase name="rolesCitizen" classname="ua.mandat.screens.ScreensTest" time="0.241"/>
+  <testcase name="directory" classname="ua.mandat.screens.ScreensTest" time="0.241"/>
+  <testcase name="review" classname="ua.mandat.screens.ScreensTest" time="0.42"/>
+  <testcase name="topics" classname="ua.mandat.screens.ScreensTest" time="0.217"/>
+  <testcase name="triage" classname="ua.mandat.screens.ScreensTest" time="0.271"/>
+  <testcase name="districtCitizen" classname="ua.mandat.screens.ScreensTest" time="0.285"/>
+  <testcase name="weekGrid" classname="ua.mandat.screens.ScreensTest" time="0.22"/>
+  <testcase name="influenceMatter" classname="ua.mandat.screens.ScreensTest" time="0.2"/>
+  <testcase name="calendarDark" classname="ua.mandat.screens.ScreensTest" time="0.253"/>
+  <testcase name="peopleCitizen" classname="ua.mandat.screens.ScreensTest" time="0.225"/>
+  <testcase name="matterCard" classname="ua.mandat.screens.ScreensTest" time="0.296"/>
+  <testcase name="calendar" classname="ua.mandat.screens.ScreensTest" time="0.348"/>
+  <testcase name="rolesActivist" classname="ua.mandat.screens.ScreensTest" time="0.195"/>
+  <testcase name="info" classname="ua.mandat.screens.ScreensTest" time="0.238"/>
+  <testcase name="next" classname="ua.mandat.screens.ScreensTest" time="0.205"/>
+  <testcase name="time" classname="ua.mandat.screens.ScreensTest" time="0.228"/>
+  <testcase name="brief" classname="ua.mandat.screens.ScreensTest" time="0.242"/>
+  <testcase name="diary" classname="ua.mandat.screens.ScreensTest" time="0.231"/>
+  <testcase name="retro" classname="ua.mandat.screens.ScreensTest" time="0.256"/>
+  <testcase name="today" classname="ua.mandat.screens.ScreensTest" time="0.293"/>
+  <testcase name="alliances" classname="ua.mandat.screens.ScreensTest" time="0.266"/>
+  <testcase name="district" classname="ua.mandat.screens.ScreensTest" time="0.222"/>
+  <testcase name="periodYear" classname="ua.mandat.screens.ScreensTest" time="0.216"/>
+  <testcase name="rolesCitizenDark" classname="ua.mandat.screens.ScreensTest" time="0.19"/>
+  <testcase name="influenceAll" classname="ua.mandat.screens.ScreensTest" time="0.216"/>
+  <testcase name="mattersCitizen" classname="ua.mandat.screens.ScreensTest" time="0.219"/>
+  <testcase name="rolesOfficial" classname="ua.mandat.screens.ScreensTest" time="0.212"/>
+  <testcase name="matters" classname="ua.mandat.screens.ScreensTest" time="0.24"/>
+  <testcase name="peopleAssistant" classname="ua.mandat.screens.ScreensTest" time="0.213"/>
+  <testcase name="eventSheet" classname="ua.mandat.screens.ScreensTest" time="0.231"/>
+  <testcase name="waiting" classname="ua.mandat.screens.ScreensTest" time="0.229"/>
+  <testcase name="oneOnOne" classname="ua.mandat.screens.ScreensTest" time="0.215"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
