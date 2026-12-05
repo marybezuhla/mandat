@@ -451,13 +451,22 @@ private fun Main(db: MandatDb, session: Session) {
         },
         // On a phone the tabs are at the bottom, under the thumb; on a tablet they move to a rail at the side
         bottomBar = { if (!wide) {
+            // With very large text five names do not fit under the icons: then only the open tab shows its
+            // name (the others are still named aloud), and a name never breaks in the middle of a word
+            val bigText = androidx.compose.ui.platform.LocalDensity.current.fontScale > 1.5f
             NavigationBar(containerColor = MaterialTheme.colorScheme.surface, tonalElevation = 0.dp) {
                 Tab.entries.forEach { t ->
                     NavigationBarItem(
                         selected = t == tab,
                         onClick = { tab = t },
                         icon = { TabIcon(t) },
-                        label = { Text(stringResource(t.title), style = MaterialTheme.typography.labelMedium) },
+                        label = {
+                            Text(
+                                stringResource(t.title), style = MaterialTheme.typography.labelMedium,
+                                maxLines = 1, softWrap = false, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                            )
+                        },
+                        alwaysShowLabel = !bigText,
                     )
                 }
             }
