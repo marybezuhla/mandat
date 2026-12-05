@@ -11,6 +11,10 @@ APK="$1"; PKG=ua.mandat; HERE="$(cd "$(dirname "$0")" && pwd)"; ROOT="$HERE/../.
 TMP="$(mktemp -d)"; PIN=1590
 
 adb shell locksettings set-pin "$PIN" >/dev/null
+# The phone's own time 14:05 today, as on the status bar, so «now» in Mandat matches the clock
+adb root >/dev/null; sleep 3
+adb shell settings put global auto_time 0
+adb shell "date $(date -u +%m%d)1405$(date -u +%Y).00" >/dev/null
 adb install -r "$APK" >/dev/null
 # A tidy status bar: fixed clock (24-hour), full battery, no notifications.
 adb shell settings put system time_12_24 24
@@ -104,6 +108,8 @@ run() {
   tap "$(s $RES options)"; tap "$(s $RES opt_look)"; sleep 2; shot 07_look
   # About is the last group: opened, then the page scrolled to its end
   MAX_UP=4 to_top "$(s $RES about_title)" 300 || true; tap "$(s $RES about_title)"; sleep 2; up; up; shot 08_about
+  # A failed look for a label leaves a picture for the log; it never goes to the store
+  rm -f "$OUT/missing.png"
 }
 
 # For review: a narrow phone with a large font, and a tablet by day and at night.
