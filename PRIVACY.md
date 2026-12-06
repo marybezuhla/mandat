@@ -24,7 +24,7 @@
 - Аналітики, реклами, акаунтів і звітів про збої назовні немає.
 
 **Як усе стерти**
-- Опції → Дані та копії → «Стерти всі дані»: після підтвердження PIN-кодом чи відбитком телефона видаляються база з усіма записами, ключ шифрування, дати нагадувань і доступ до теки автокопій. Лишаються налаштування вигляду, знімків екрана й автоблокування та модель ШІ (у них немає ваших даних). Нагадування й «Лише PIN» вимикаються: їх можна ввімкнути знову.
+- Налаштування → Дані та копії → «Стерти всі дані»: після підтвердження PIN-кодом чи відбитком телефона видаляються база з усіма записами, ключ шифрування, дати нагадувань і доступ до теки автокопій. Лишаються налаштування вигляду, знімків екрана й автоблокування та модель ШІ (у них немає ваших даних). Нагадування й «Лише PIN» вимикаються: їх можна ввімкнути знову.
 - Видалення застосунку (системне питання Android) прибирає все, що він зберігав на телефоні, разом із ключем і моделлю ШІ.
 - Ваші файли резервних копій та експорту лишаються там, куди ви їх зберегли: їх видаляєте ви.
 
@@ -56,7 +56,7 @@ Mandat has no internet permission: it sends nothing and downloads nothing by its
 - No analytics, ads, accounts or crash reports sent anywhere.
 
 **How to erase everything**
-- Options → Data and backups → Erase all data: after you confirm with the phone's PIN or fingerprint, the database with every record, the encryption key, the reminder dates and the access to the automatic backup folder are removed. Appearance, screenshot and automatic-lock settings and the AI model stay (they hold none of your data). Reminders and PIN only are switched off: you can turn them on again.
+- Settings → Data and backups → Erase all data: after you confirm with the phone's PIN or fingerprint, the database with every record, the encryption key, the reminder dates and the access to the automatic backup folder are removed. Appearance, screenshot and automatic-lock settings and the AI model stay (they hold none of your data). Reminders and PIN only are switched off: you can turn them on again.
 - Uninstalling the app (Android asks to confirm) removes everything it kept on the phone, the key and the AI model included.
 - Your backup and export files stay where you saved them: you delete those yourself.
 

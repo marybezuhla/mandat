@@ -8,7 +8,7 @@
     <string name="unlock_title">Unlock Mandat</string>
     <string name="unlock_subtitle">Use your fingerprint or phone PIN</string>
     <string name="first_run_title">Welcome to Mandat</string>
-    <string name="first_run_text">Everything you add stays on this phone and is always encrypted. Mandat has no internet access.\n\nMandat has no password of its own: it opens with what opens the phone: a fingerprint, a PIN, a password or a pattern.\n\nImportant. The records on this phone are lost for good if you turn the screen lock off (even briefly), reset the phone to factory settings, or uninstall Mandat. Only a backup kept outside the phone saves them: Options → Data and backups.</string>
+    <string name="first_run_text">Everything you add stays on this phone and is always encrypted. Mandat has no internet access.\n\nMandat has no password of its own: it opens with what opens the phone: a fingerprint, a PIN, a password or a pattern.\n\nImportant. The records on this phone are lost for good if you turn the screen lock off (even briefly), reset the phone to factory settings, or uninstall Mandat. Only a backup kept outside the phone saves them: Settings → Data and backups.</string>
     <string name="first_run_start">Start</string>
     <string name="no_screen_lock">Set a screen lock on the phone first: in the phone\'s settings (Security or Lock screen) choose a PIN, a password or a pattern, then come back here. Mandat opens with what opens the phone, and that is how it protects your records.</string>
     <string name="key_lost">The encryption key is no longer available (for example, the screen lock was removed or the app data was partly lost). Mandat will not delete anything by itself. Your data can be restored only from an encrypted backup; without one it cannot be brought back.</string>
@@ -35,7 +35,7 @@
     <string name="delete">Delete</string>
     <string name="lock_now">Lock Mandat</string>
 
-    <string name="options">Options</string>
+    <string name="options">Settings</string>
     <string name="back">Back</string>
     <string name="backup_title">Backup</string>
     <string name="backup_text">One file with all your data, encrypted with your password. Save it wherever you like: a USB stick, a computer, your own cloud. Use it to restore data or move to a new phone or tablet.</string>
@@ -79,7 +79,7 @@
     <string name="erase_confirm_lock">Confirm: all data will be erased</string>
     <string name="start_over">Start over and restore from a backup</string>
     <string name="start_over_title">Start over?</string>
-    <string name="start_over_text">The data on this phone cannot be opened any more. Starting over deletes it from this phone for good. Then restore your data from a backup: Options → Data and backups → Restore from a backup.</string>
+    <string name="start_over_text">The data on this phone cannot be opened any more. Starting over deletes it from this phone for good. Then restore your data from a backup: Settings → Data and backups → Restore from a backup.</string>
     <string name="start_over_confirm">Delete and start over</string>
     <string name="restore_save_first">Save current first</string>
     <string name="suggest_password">Suggest a password</string>
@@ -134,7 +134,7 @@
     <string name="focus_empty">Nothing in focus. Choose up to five matters you live with this week.</string>
     <string name="to_matter">Make a matter</string>
     <string name="roles_title">Your roles</string>
-    <string name="roles_text">Roles are your \"hats\": positions and lines of work. Matters are grouped by them, so no role is forgotten. Pick a body or organisation and a position (optionally a name or topic) and tap \"Add this role\"; repeat for each. You can change roles any time in Options.</string>
+    <string name="roles_text">Roles are your \"hats\": positions and lines of work. Matters are grouped by them, so no role is forgotten. Pick a body or organisation and a position (optionally a name or topic) and tap \"Add this role\"; repeat for each. You can change roles any time in Settings.</string>
     <string name="roles_done">Done</string>
     <string name="roles_skip">Later</string>
     <string name="roles_manage">Roles</string>
@@ -811,7 +811,7 @@
     <string name="mode_title">Your mode</string>
     <string name="mode_rada">Verkhovna Rada</string>
     <string name="mode_council">Local council</string>
-    <string name="mode_hint">Changes the bodies, positions, text templates and some names; your records stay the same. Can be changed in Options.</string>
+    <string name="mode_hint">Changes the bodies, positions, text templates and some names; your records stay the same. Can be changed in Settings.</string>
     <string name="type_BILL_council">Draft decision</string>
     <string name="type_INVESTIGATION_council">Control check</string>
     <string name="opt_work_plain">Work: roles and communities</string>
@@ -982,7 +982,7 @@
     <string name="export_lens_note">The lens hides matters of other roles: they and what is linked to them are left out.</string>
     <string name="export_too_big">The file came out larger than 16 MB, and Mandat could not open it later. Nothing was written: choose less, or a ZIP.</string>
     <string name="import_mandat_not">This is not a Mandat export file.</string>
-    <string name="import_mandat_is_backup">This is a backup, not an export file. Restore it in Options, under Backup.</string>
+    <string name="import_mandat_is_backup">This is a backup, not an export file. Restore it in Settings, under Backup.</string>
     <string name="notice_is_export">This is a Mandat export file, not a backup. Open it in Export and import. Nothing was changed.</string>
     <string name="brief_title">Brief before a meeting</string>
     <string name="brief_meetings">Meetings</string>
@@ -1519,9 +1519,9 @@
     <string name="event_choice_skip">Not on this date</string>
     <string name="mode_activist">Civic work</string>
     <string name="mode_activist_hint">For activists, volunteers and staff of civic organisations, funds, coalitions, initiatives, trade unions, newsrooms. Here you write to the authorities; you do not work in them.</string>
-    <string name="mode_citizen_hint">For your own affairs: home, the homeowners\' association, family, appeals. \"Simple view\" in Options leaves on the screens only what is needed most.</string>
-    <string name="mode_choose_first">Choose one: what you do. The words Mandat uses with you, and the ready lists it offers, follow it. A wrong choice does no harm: your records do not depend on it, and you can change it at any time in Options.</string>
-    <string name="roles_text_civic">Where do you have matters? For example: personal, family, the homeowners\' association, an organisation. Matters are grouped by these areas, so none gets lost. Choose from the list, add a name if you like and tap \"Add this role\"; you can add several. You can also skip this: all of it is added and changed at any time in Options.</string>
+    <string name="mode_citizen_hint">For your own affairs: home, the homeowners\' association, family, appeals. \"Simple view\" in Settings leaves on the screens only what is needed most.</string>
+    <string name="mode_choose_first">Choose one: what you do. The words Mandat uses with you, and the ready lists it offers, follow it. A wrong choice does no harm: your records do not depend on it, and you can change it at any time in Settings.</string>
+    <string name="roles_text_civic">Where do you have matters? For example: personal, family, the homeowners\' association, an organisation. Matters are grouped by these areas, so none gets lost. Choose from the list, add a name if you like and tap \"Add this role\"; you can add several. You can also skip this: all of it is added and changed at any time in Settings.</string>
     <string name="role_body_civic">Organisation or area</string>
     <string name="role_position_civic">What you are there</string>
     <string name="type_GRANT">Grant / project</string>
@@ -1569,7 +1569,7 @@
     <string name="event_to_phone_person">Someone you hide in trip mode takes part. The copy of the event in the phone calendar will stay visible even in trip mode.</string>
     <string name="event_to_phone_repeat">This event repeats: the phone calendar gets its next date with its repeat rule; the dates you took out or changed on their own are not passed on.</string>
     <string name="event_skipped">Dates taken out (tap one to bring it back)</string>
-    <string name="mode_citizen_first">Simple view is already on. You can turn it off at any time in Options.</string>
+    <string name="mode_citizen_first">Simple view is already on. You can turn it off at any time in Settings.</string>
     <string name="mode_official_hint">For your own planning: deadlines, delegations, meetings, receptions. Do not put in documents or information with restricted access, the texts of appeals or applicants\' personal data: a number, a date and a short mark are enough.</string>
     <string name="civic_body_family">Family and home</string>
     <string name="act_pos_board_chair">Chair of the board</string>
@@ -1620,7 +1620,7 @@
     <string name="cat_NEIGHBOUR">Neighbour</string>
     <string name="person_delete_all">Together with their delegations, promises, media items and alliances</string>
     <string name="person_delete_all_confirm">Delete this person together with their delegations, promises, media items and alliances (or arrangements)? Events stay, only without them among the participants. This cannot be undone.</string>
-    <string name="export_sensitive_note">Trip mode is off, so the files will also hold sensitive matters and the people you hide (the packet for a colleague never holds them). If they must not be there, turn trip mode on in Options first.</string>
+    <string name="export_sensitive_note">Trip mode is off, so the files will also hold sensitive matters and the people you hide (the packet for a colleague never holds them). If they must not be there, turn trip mode on in Settings first.</string>
     <string name="auto_check_password">Check that I remember the password</string>
     <string name="notice_password_right">The password is right. Automatic backups will open with it.</string>
     <string name="notice_password_wrong">This is not the password. Check the keyboard language and capital letters. If you have really forgotten it, the automatic backups already made cannot be opened: turn automatic backups off, turn them on again with a new password and make a backup at once.</string>
