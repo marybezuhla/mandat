@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.ExportTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-06T16:23:39.397Z" hostname="ip-10-0-129-130" time="0.072">
+  <properties/>
+  <testcase name="contactsFromCsv" classname="ua.mandat.ExportTest" time="0.003"/>
+  <testcase name="longContinuationIsLinearAndBounded" classname="ua.mandat.ExportTest" time="0.058"/>
+  <testcase name="emojiNotSplitByFolding" classname="ua.mandat.ExportTest" time="0.004"/>
+  <testcase name="csvIsSafe" classname="ua.mandat.ExportTest" time="0.001"/>
+  <testcase name="csvColumnsCapped" classname="ua.mandat.ExportTest" time="0.002"/>
+  <testcase name="icsRoundTrip" classname="ua.mandat.ExportTest" time="0.002"/>
+  <testcase name="notes" classname="ua.mandat.ExportTest" time="0.001"/>
+  <testcase name="exportMark" classname="ua.mandat.ExportTest" time="0.0"/>
+  <testcase name="markdownLineStartsStayText" classname="ua.mandat.ExportTest" time="0.0"/>
+  <testcase name="negativeAmountStaysNumber" classname="ua.mandat.ExportTest" time="0.001"/>
+  <testcase name="markdownLinksEscaped" classname="ua.mandat.ExportTest" time="0.0"/>
+  <testcase name="vcardRoundTrip" classname="ua.mandat.ExportTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

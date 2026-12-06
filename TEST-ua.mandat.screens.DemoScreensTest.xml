@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.screens.DemoScreensTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-12-06T16:23:45.778Z" hostname="ip-10-0-129-130" time="14.438">
+  <properties/>
+  <testcase name="wholeApp" classname="ua.mandat.screens.DemoScreensTest" time="5.872"/>
+  <testcase name="budget" classname="ua.mandat.screens.DemoScreensTest" time="0.602"/>
+  <testcase name="promises" classname="ua.mandat.screens.DemoScreensTest" time="0.618"/>
+  <testcase name="people" classname="ua.mandat.screens.DemoScreensTest" time="0.52"/>
+  <testcase name="directory" classname="ua.mandat.screens.DemoScreensTest" time="0.366"/>
+  <testcase name="review" classname="ua.mandat.screens.DemoScreensTest" time="0.676"/>
+  <testcase name="topics" classname="ua.mandat.screens.DemoScreensTest" time="0.476"/>
+  <testcase name="triage" classname="ua.mandat.screens.DemoScreensTest" time="0.533"/>
+  <testcase name="calendar" classname="ua.mandat.screens.DemoScreensTest" time="0.446"/>
+  <testcase name="info" classname="ua.mandat.screens.DemoScreensTest" time="0.44"/>
+  <testcase name="time" classname="ua.mandat.screens.DemoScreensTest" time="0.497"/>
+  <testcase name="week" classname="ua.mandat.screens.DemoScreensTest" time="0.404"/>
+  <testcase name="diary" classname="ua.mandat.screens.DemoScreensTest" time="0.315"/>
+  <testcase name="graph" classname="ua.mandat.screens.DemoScreensTest" time="0.322"/>
+  <testcase name="retro" classname="ua.mandat.screens.DemoScreensTest" time="0.479"/>
+  <testcase name="texts" classname="ua.mandat.screens.DemoScreensTest" time="0.337"/>
+  <testcase name="today" classname="ua.mandat.screens.DemoScreensTest" time="0.452"/>
+  <testcase name="district" classname="ua.mandat.screens.DemoScreensTest" time="0.37"/>
+  <testcase name="matters" classname="ua.mandat.screens.DemoScreensTest" time="0.324"/>
+  <testcase name="influence" classname="ua.mandat.screens.DemoScreensTest" time="0.386"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

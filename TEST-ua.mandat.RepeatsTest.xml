@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.RepeatsTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-12-06T16:23:45.543Z" hostname="ip-10-0-129-130" time="0.023">
+  <properties/>
+  <testcase name="aDamagedRecordNeverMakesAnEndlessList" classname="ua.mandat.RepeatsTest" time="0.002"/>
+  <testcase name="aTimeThatLastsSeveralDaysTouchesTheDaysItCovers" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="untilAndSkippedDays" classname="ua.mandat.RepeatsTest" time="0.001"/>
+  <testcase name="remindersComeForTheComingTimes" classname="ua.mandat.RepeatsTest" time="0.002"/>
+  <testcase name="movingASeriesKeepsItsSkippedTimesSkipped" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="weeklyAndEveryTwoWeeks" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="eachTimeKeepsOneOffEventsAndCountsEveryTimeOfARepeatingOne" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="aMonthWithoutThatDayTakesItsLastDay" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="anEventThatHappensOnceHasOneTime" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="cleaningKeepsARepeatOnlyWhereItMakesSense" classname="ua.mandat.RepeatsTest" time="0.003"/>
+  <testcase name="aRepeatingMeetingThatHappenedIsTheLastContact" classname="ua.mandat.RepeatsTest" time="0.001"/>
+  <testcase name="damagedSkippedDaysAndFirstDaysDoNoHarm" classname="ua.mandat.RepeatsTest" time="0.001"/>
+  <testcase name="aSensitivePersonHidesTheirEventsAndIsFoundByTheFullName" classname="ua.mandat.RepeatsTest" time="0.001"/>
+  <testcase name="peopleMetMostOftenCountEveryTimeOfARepeatingMeeting" classname="ua.mandat.RepeatsTest" time="0.002"/>
+  <testcase name="aRuleMandatCannotKeepIsTakenOnce" classname="ua.mandat.RepeatsTest" time="0.0"/>
+  <testcase name="theCalendarFileKeepsTheRepeat" classname="ua.mandat.RepeatsTest" time="0.004"/>
+  <testcase name="aCalendarFromElsewhereKeepsEveryDayLeftOutAndDoesNotDoubleAMovedTime" classname="ua.mandat.RepeatsTest" time="0.001"/>
+  <testcase name="aTimedRepeatingEventCarriesItsTimeZone" classname="ua.mandat.RepeatsTest" time="0.002"/>
+  <testcase name="severalWeekdaysAndANumberedWeekdayOfTheMonth" classname="ua.mandat.RepeatsTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

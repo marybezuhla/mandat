@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.mandat.BackupStreamTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-06T16:23:38.414Z" hostname="ip-10-0-129-130" time="0.964">
+  <properties/>
+  <testcase name="theSaltIsBoundIntoTheFile" classname="ua.mandat.BackupStreamTest" time="0.085"/>
+  <testcase name="anOlderOnePieceFileIsNotTakenForOneInParts" classname="ua.mandat.BackupStreamTest" time="0.03"/>
+  <testcase name="theStoredKeyOfAutomaticCopiesMakesFilesThePasswordOpens" classname="ua.mandat.BackupStreamTest" time="0.026"/>
+  <testcase name="wrongPasswordAnyChangeOrCutIsRefused" classname="ua.mandat.BackupStreamTest" time="0.274"/>
+  <testcase name="opensAFileMadeInTheRecoveryScriptsLayout" classname="ua.mandat.BackupStreamTest" time="0.01"/>
+  <testcase name="roundTripRowByRow" classname="ua.mandat.BackupStreamTest" time="0.024"/>
+  <testcase name="compressedAndWithoutAnyMarker" classname="ua.mandat.BackupStreamTest" time="0.162"/>
+  <testcase name="oddContentsAreRefused" classname="ua.mandat.BackupStreamTest" time="0.062"/>
+  <testcase name="partsCutSwappedOrRepeatedAreRefused" classname="ua.mandat.BackupStreamTest" time="0.289"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
