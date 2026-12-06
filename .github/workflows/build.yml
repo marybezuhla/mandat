@@ -77,18 +77,22 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    outputs:
+      released: ${{ steps.version.outputs.released }}
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           persist-credentials: false
 
       - name: Check version
+        id: version
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           V="$(tr -d '[:space:]' < version.txt)"
           echo "$V" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$' || { echo "::error::version.txt must be major.minor.patch, got '$V'"; exit 1; }
-          # A push to main becomes a release: stop here, before any approval, unless this version is new.
+          # A push to main becomes a release; a version already out only builds and tests (no release, no
+          # approval asked). Any other doubt stops here, before any approval.
           if [ "${{ github.event_name }}" = push ] && [ "${{ github.ref }}" = refs/heads/main ]; then
             REPO="repos/${{ github.repository }}"
             # Only "404" means "not there": any other failure stops the build instead of passing as "new"
@@ -97,7 +101,10 @@ jobs:
               echo "$out" | grep -q "HTTP 404" && return 0
               echo "::error::Could not check $1: $out"; exit 1
             }
-            absent "$REPO/releases/tags/v$V" || { echo "::error::v$V is already released; raise version.txt first."; exit 1; }
+            if ! absent "$REPO/releases/tags/v$V"; then
+              echo "::notice::v$V is already released: this push only builds and tests. Raise version.txt to release."
+              echo "released=true" >> "$GITHUB_OUTPUT"; exit 0
+            fi
             # A tag left without a release would be reused as it is, pointing at other code
             absent "$REPO/git/ref/tags/v$V" || { echo "::error::The tag v$V already exists; raise version.txt first."; exit 1; }
             LATEST="$(gh api "$REPO/releases/latest" --jq .tag_name 2>/dev/null || true)"
@@ -197,7 +204,7 @@ jobs:
   release:
     # Published only when the tests passed too
     needs: [test, build]
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.build.outputs.released != 'true'
     runs-on: ubuntu-latest
     environment: release
     # One release at a time: a second merge waits instead of racing the first
