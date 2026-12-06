@@ -24,7 +24,7 @@
 
 - 📲 **Напряму:** завантажте файл `.apk` звідси: [github.com/marybezuhla/mandat/releases/latest](https://github.com/marybezuhla/mandat/releases/latest).
 - 🔄 **З оновленнями:** скористайтеся безкоштовним застосунком Obtainium. Його можна встановити з F-Droid: [f-droid.org/packages/dev.imranr.obtainium.fdroid](https://f-droid.org/packages/dev.imranr.obtainium.fdroid) (F-Droid — це безкоштовний каталог застосунків для Android, щось на зразок Google Play. Усі застосунки там мають відкритий код, без реклами й стеження, а перед публікацією їх перевіряють і збирають самі укладачі каталогу). В Obtainium натисніть «Додати застосунок» і вставте посилання `github.com/marybezuhla/mandat`. Перед оновленням радимо зробити резервну копію.
-- 🤖 **ШІ (необов'язково):** Опції → «ШІ» → «Завантажити модель» (≈2,6 ГБ) → «Обрати файл моделі». Файл перевіряється за контрольною сумою.
+- 🤖 **ШІ (необов'язково):** Налаштування → «ШІ» → «Завантажити модель» (≈2,6 ГБ) → «Обрати файл моделі». Файл перевіряється за контрольною сумою.
 
 ## Прозорість
 
@@ -66,7 +66,7 @@ A private, offline organiser for Android: matters, people, calendar, delegations
 
 - 📲 **Directly:** download the `.apk` file from [github.com/marybezuhla/mandat/releases/latest](https://github.com/marybezuhla/mandat/releases/latest).
 - 🔄 **With updates:** use the free app Obtainium, available on F-Droid: [f-droid.org/packages/dev.imranr.obtainium.fdroid](https://f-droid.org/packages/dev.imranr.obtainium.fdroid) (F-Droid is a free catalogue of Android apps, a bit like Google Play: every app there is open source, without ads or tracking, and is checked and built by the catalogue's maintainers before publishing). In Obtainium tap "Add App" and paste `github.com/marybezuhla/mandat`. Make a backup before updating.
-- 🤖 **AI (optional):** Options → AI → Download the model (≈2.6 GB) → Choose the model file. The file is checked by its checksum.
+- 🤖 **AI (optional):** Settings → AI → Download the model (≈2.6 GB) → Choose the model file. The file is checked by its checksum.
 
 ## Transparency
 
