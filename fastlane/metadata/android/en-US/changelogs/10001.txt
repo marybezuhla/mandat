@@ -1,0 +1,3 @@
+Version 1.0.1.
+• Tab names no longer break mid-word with very large text.
+• An icon on the app page.
